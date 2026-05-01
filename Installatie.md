@@ -1,4 +1,4 @@
-# Het installeren van Docker desktop
+# Installeren van Docker desktop
 ## stap 1
 Ga naar https://www.docker.com/products/docker-desktop/ en kies de download voor uw toestel.
 
@@ -35,10 +35,23 @@ Herstart uw computer om alles tegoei te doen werken.
 
 <img width="636" height="62" alt="image" src="https://github.com/user-attachments/assets/28891227-a035-4883-b36e-2ab4c5c4c61c" />
 
+# Installeren van wls
+Open je **cmd **of **powershell terminal ** en voer het commando: **wsl --install** uit.
+
+<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/84bd17ae-1939-4466-956c-6ba6a094007b" />
+
+
 # Verifiëren
-Open je cmd of powershell terminal en voer het comando ****docker --version**** uit. En kijk na of je iets krijgt dat lijkt op: ****Docker version 29.4.1, build 055a478****
+## Docker desktop verifiëren
+Open je **cmd **of  **powershell terminal **en voer het comando ****docker --version**** uit. En kijk na of je iets krijgt dat lijkt op: ****Docker version 29.4.1, build 055a478****
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/8e04e0de-17db-4aa5-ba19-820e3138e0df" />
+
+## Wsl verifiëren 
+Open je **cmd **of  **powershell terminal **en voer het comando ****wsl --version**** uit. En kijk na of je iets krijgt dat lijkt op: ****WSL-versie: 2.6.3.0****
+
+<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/299c2221-c7eb-40ad-8648-61ed6a07f275" />
+
 
 
 
