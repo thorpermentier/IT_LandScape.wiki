@@ -24,6 +24,34 @@ Belangrijke redenen:
 * Lichtgewicht en snel
 * Starten in seconden (of minder)
 
+# Voordelen van Docker
+
+## Portability (overdraagbaarheid):
+Containers draaien identiek op elke omgeving waar Docker beschikbaar is.
+
+## Consistency (consistentie):
+Geen verschillen meer tussen development, staging en productie.
+
+## Snelheid:
+Containers starten snel en gebruiken minder resources dan VM’s.
+
+# Historische context
+
+Docker werd geïntroduceerd in 2013 door Docker Inc.. Het bouwde voort op bestaande Linux-technologieën zoals namespaces en cgroups.
+
+Sindsdien is Docker uitgegroeid tot een kerntechnologie binnen DevOps en cloud-native development. Samen met tools zoals Kubernetes vormt het de basis van moderne infrastructuren.
+
+# Huidige toepassingen
+
+## Webapplicaties:
+Eenvoudig deployen van front-end en back-end services.
+
+## Microservices-architectuur:
+Elke service draait in een aparte container → schaalbaar en onderhoudbaar.
+
+## CI/CD pipelines:
+Docker wordt gebruikt in build- en testprocessen voor consistente omgevingen, bijvoorbeeld in tools zoals Jenkins of GitHub Actions.
+
 
 
 
