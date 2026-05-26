@@ -2,7 +2,7 @@
 
 ## Inhoud
 
-### Deel 1 — Docker Basis
+### Docker Basis
 - [Inleiding tot Docker](Inleiding-tot-Docker)
   - Wat is Docker?
   - Waarom Docker gebruiken?
@@ -77,7 +77,7 @@
 
 ---
 
-### Deel 2 — CMS via Docker
+### CMS via Docker
 
 - [Inleiding tot het gekozen CMS](Inleiding-tot-het-gekozen-CMS)
   - Welk CMS werd gekozen?
@@ -119,7 +119,7 @@
 
 ---
 
-### Deel 3 — MongoDB met Docker Compose
+### MongoDB met Docker Compose
 
 - [Inleiding tot MongoDB](Inleiding-tot-MongoDB)
   - Wat is MongoDB?
@@ -164,7 +164,7 @@
 
 ---
 
-### Deel 4 — CI/CD met GitHub Actions
+### CI/CD met GitHub Actions
 
 - [Inleiding tot CI/CD](Inleiding-tot-CICD)
   - Wat is CI/CD?
