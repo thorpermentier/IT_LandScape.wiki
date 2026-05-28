@@ -2,17 +2,17 @@
 
 # Inhoud
 
-* [[Inleiding tot CI/CD](#inleiding-tot-cicd)
-* [[Voordelen van CI/CD](#voordelen-van-cicd)
-* [[Projectoverzicht](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#projectoverzicht)](#projectoverzicht)
-* [[Applicatie voorbereiden](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#applicatie-voorbereiden)](#applicatie-voorbereiden)
-* [[Docker image bouwen](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#docker-image-bouwen)](#docker-image-bouwen)
-* [[GitHub Actions pipeline](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#github-actions-pipeline)](#github-actions-pipeline)
-* [[GitHub Container Registry](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#github-container-registry)](#github-container-registry)
-* [[Workflow uitleg](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#workflow-uitleg)](#workflow-uitleg)
-* [[Screenshots](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#screenshots)](#screenshots)
-* [[Problemen en oplossingen](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#problemen-en-oplossingen)](#problemen-en-oplossingen)
-* [[Conclusie](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#conclusie)](#conclusie)
+* [Inleiding tot CI/CD](#inleiding-tot-cicd)
+* [Voordelen van CI/CD](#voordelen-van-cicd)
+* [Projectoverzicht](#projectoverzicht)
+* [Applicatie voorbereiden](#applicatie-voorbereiden)
+* [Docker image bouwen](#docker-image-bouwen)
+* [GitHub Actions pipeline](#github-actions-pipeline)
+* [GitHub Container Registry](#github-container-registry)
+* [Workflow uitleg](#workflow-uitleg)
+* [Screenshots](#screenshots)
+* [Problemen en oplossingen](#problemen-en-oplossingen)
+* [Conclusie](#conclusie)
 
 ---
 
