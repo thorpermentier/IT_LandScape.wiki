@@ -2,11 +2,11 @@
 
 # Inhoud
 
-* [[Inleiding](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#inleiding)](#inleiding)
-* [[Installatie](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#installatie)](#installatie)
-* [[Docker Commando’s](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#docker-commandos)](#docker-commandos)
-* [[Dockerfile](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#dockerfile)](#dockerfile)
-* [[Docker Compose](https://chatgpt.com/c/6a17fd02-7ff0-83eb-b05e-cc3ca815c4d7#docker-compose)](#docker-compose)
+* [Inleiding](#inleiding)
+* [Installatie](#installatie)
+* [Docker Commando’s](#docker-commandos)
+* [Dockerfile](#dockerfile)
+* [Docker Compose](#docker-compose)
 
 ---
 
