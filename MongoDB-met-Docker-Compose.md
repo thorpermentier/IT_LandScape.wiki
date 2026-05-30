@@ -173,7 +173,7 @@ http://localhost:8081
 
 Vul het wachtwoord en login in die ingesteld staat in de .yaml document.
 ```yaml id="9t5s9d"
-   Gebruiker: admin
+Gebruiker: admin
 Wachtwoord: pass
 
 ```
