@@ -138,14 +138,14 @@ Voer volgend commando uit:
 ```bash id="6j3l0p"
 docker compose up -d
 ```
-<img width="2170" height="506" alt="image" src="https://github.com/user-attachments/assets/2f66b611-73d0-4739-991e-32f9ec1ac89d" />
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/2f66b611-73d0-4739-991e-32f9ec1ac89d" />
 
 Docker zal nu:
 
 * een MongoDB database starten
 * een Mongo Express beheerinterface starten
 
-<img width="2144" height="554" alt="image" src="https://github.com/user-attachments/assets/5cd704ef-df3c-422c-9327-a8d229819358" />
+<img width="1000" height="275" alt="image" src="https://github.com/user-attachments/assets/5cd704ef-df3c-422c-9327-a8d229819358" />
 
 
 # Stap 4 — Controleer de actieve containers
@@ -160,7 +160,7 @@ Je zou volgende containers moeten zien:
 
 * mongodb_container
 * mongo_express
-<img width="2166" height="418" alt="image" src="https://github.com/user-attachments/assets/431c9f23-3d8b-49d1-a833-e9aa5f7bb8c1" />
+<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/431c9f23-3d8b-49d1-a833-e9aa5f7bb8c1" />
 
 
 # Stap 5 — Open Mongo Express
@@ -179,6 +179,7 @@ Wachtwoord: pass
 ```
 Nu verschijnt de Mongo Express webinterface waarmee je MongoDB kan beheren.
 
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/2074687c-07f8-4067-a833-1d08b5333e78" />
 
 
 # Docker commando's voor MongoDB beheer
