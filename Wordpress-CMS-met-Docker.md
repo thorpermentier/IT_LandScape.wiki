@@ -344,7 +344,7 @@ Met Docker kon ik eenvoudig een volledige WordPress omgeving opstarten zonder so
 
 WordPress bleek zeer geschikt voor het maken van een online CV dankzij:
 
-* de gebruiksvriendelijke editor;
-* professionele thema’s;
-* uitbreidbaarheid via plugins;
-* eenvoudige structuur.
+* de gebruiksvriendelijke editor
+* professionele thema’s
+* uitbreidbaarheid via plugins
+* eenvoudige structuur
