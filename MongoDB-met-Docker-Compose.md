@@ -1,5 +1,3 @@
-# MongoDB met Docker Compose
-
 # Inleiding tot MongoDB
 
 ## Wat is MongoDB?
@@ -10,12 +8,11 @@ In tegenstelling tot relationele databanken zoals MySQL gebruikt MongoDB een fle
 
 MongoDB is ontwikkeld voor:
 
-* hoge prestaties;
-* schaalbaarheid;
-* flexibiliteit;
-* moderne webapplicaties.
+* hoge prestaties
+* schaalbaarheid
+* flexibiliteit
+* moderne webapplicaties
 
----
 
 # Voordelen van een NoSQL database
 
@@ -37,23 +34,22 @@ MongoDB is geoptimaliseerd voor snelle lees- en schrijfbewerkingen.
 
 Ideaal voor:
 
-* webapplicaties;
-* realtime systemen;
-* cloud toepassingen;
-* big data.
+* webapplicaties
+* realtime systemen
+* cloud toepassingen
+* big data
 
----
 
 # Praktische toepassingen van MongoDB
 
 MongoDB wordt vaak gebruikt voor:
 
-* sociale media platformen;
-* e-commerce websites;
-* gaming applicaties;
-* IoT systemen;
-* mobiele applicaties;
-* content management systemen.
+* sociale media platformen
+* e-commerce websites
+* gaming applicaties
+* IoT systemen
+* mobiele applicaties
+* content management systemen
 
 Bekende bedrijven die MongoDB gebruiken:
 
@@ -62,7 +58,6 @@ Bekende bedrijven die MongoDB gebruiken:
 * Adobe
 * Google
 
----
 
 # MongoDB opzetten met Docker Compose
 
@@ -74,7 +69,6 @@ Voor deze opdracht heb je nodig:
 * Docker Compose
 * GitHub account
 
----
 
 # Stap 1 — Maak een projectmap
 
@@ -146,13 +140,15 @@ Voer volgend commando uit:
 ```bash id="6j3l0p"
 docker compose up -d
 ```
+<img width="2170" height="506" alt="image" src="https://github.com/user-attachments/assets/2f66b611-73d0-4739-991e-32f9ec1ac89d" />
 
 Docker zal nu:
 
 * een MongoDB database starten;
 * een Mongo Express beheerinterface starten.
 
----
+<img width="2144" height="554" alt="image" src="https://github.com/user-attachments/assets/5cd704ef-df3c-422c-9327-a8d229819358" />
+
 
 # Stap 4 — Controleer de actieve containers
 
@@ -166,8 +162,8 @@ Je zou volgende containers moeten zien:
 
 * mongodb_container
 * mongo_express
+<img width="2166" height="418" alt="image" src="https://github.com/user-attachments/assets/431c9f23-3d8b-49d1-a833-e9aa5f7bb8c1" />
 
----
 
 # Stap 5 — Open Mongo Express
 
@@ -177,26 +173,17 @@ Ga naar:
 http://localhost:8081
 ```
 
+Vul het wachtwoord en login in die ingesteld staat in de .yaml document.
+```yaml id="9t5s9d"
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
+      ME_CONFIG_MONGODB_ADMINPASSWORD: admin123
+      ME_CONFIG_MONGODB_SERVER: mongodb
+
+```
 Nu verschijnt de Mongo Express webinterface waarmee je MongoDB kan beheren.
 
----
 
-# Screenshots toevoegen
-
-Voeg screenshots toe van:
-
-* docker-compose.yml
-* actieve containers
-* Mongo Express interface
-* databases en collecties
-
-Voorbeeld:
-
-```markdown id="3d8n6y"
-![MongoDB containers](images/mongodb-containers.png)
-```
-
----
 
 # Docker commando's voor MongoDB beheer
 
@@ -206,7 +193,7 @@ Voorbeeld:
 docker ps
 ```
 
----
+
 
 ## Container stoppen
 
@@ -214,7 +201,7 @@ docker ps
 docker stop mongodb_container
 ```
 
----
+
 
 ## Container opnieuw starten
 
@@ -222,7 +209,7 @@ docker stop mongodb_container
 docker start mongodb_container
 ```
 
----
+
 
 ## Logs bekijken
 
@@ -230,7 +217,6 @@ docker start mongodb_container
 docker logs mongodb_container
 ```
 
----
 
 ## Verbinden met MongoDB container
 
@@ -238,7 +224,6 @@ docker logs mongodb_container
 docker exec -it mongodb_container mongosh
 ```
 
----
 
 # MongoDB beheren via Mongo Express
 
@@ -246,13 +231,11 @@ Mongo Express is een webinterface voor MongoDB.
 
 Hiermee kan je:
 
-* databases bekijken;
-* collecties aanmaken;
-* documenten toevoegen;
-* queries uitvoeren;
-* data verwijderen.
-
----
+* databases bekijken
+* collecties aanmaken
+* documenten toevoegen
+* queries uitvoeren
+* data verwijderen
 
 # Voorbeeld van een database aanmaken
 
@@ -264,7 +247,6 @@ Naam:
 schoolDB
 ```
 
----
 
 ## Stap 2 — Maak een collectie
 
@@ -274,7 +256,6 @@ Naam:
 students
 ```
 
----
 
 ## Stap 3 — Voeg een document toe
 
@@ -286,7 +267,6 @@ students
 }
 ```
 
----
 
 # Persistente opslag met Docker Volumes
 
@@ -303,8 +283,6 @@ volumes:
 
 Hierdoor blijft de database persistent opgeslagen.
 
----
-
 # Basisbeheer van MongoDB
 
 # Back-ups maken
@@ -315,7 +293,6 @@ Gebruik volgend commando:
 docker exec mongodb_container mongodump --out /backup
 ```
 
----
 
 # Back-up kopiëren naar lokale computer
 
@@ -323,7 +300,6 @@ docker exec mongodb_container mongodump --out /backup
 docker cp mongodb_container:/backup ./backup
 ```
 
----
 
 # Back-up terugzetten
 
@@ -331,7 +307,6 @@ docker cp mongodb_container:/backup ./backup
 docker exec mongodb_container mongorestore /backup
 ```
 
----
 
 # Schaalbaarheid van MongoDB
 
@@ -342,8 +317,6 @@ MongoDB ondersteunt horizontale schaalbaarheid via:
 * clustering.
 
 Dit maakt MongoDB geschikt voor grote applicaties en cloudomgevingen.
-
----
 
 # Problemen en oplossingen
 
@@ -356,16 +329,15 @@ ports:
   - "27018:27017"
 ```
 
----
 
 ## Probleem: Mongo Express kan niet verbinden
 
 Controleer:
 
-* gebruikersnaam;
-* wachtwoord;
-* container namen;
-* docker logs.
+* gebruikersnaam
+* wachtwoord
+* container namen
+* docker logs
 
 Gebruik:
 
@@ -373,7 +345,6 @@ Gebruik:
 docker logs mongo_express
 ```
 
----
 
 # Handige bronnen
 
@@ -393,7 +364,6 @@ docker logs mongo_express
 
 * https://hub.docker.com/_/mongo-express
 
----
 
 # Conclusie
 
@@ -401,9 +371,8 @@ Met Docker Compose kon ik eenvoudig een volledige MongoDB omgeving opzetten incl
 
 MongoDB biedt:
 
-* flexibiliteit;
-* schaalbaarheid;
-* snelle prestaties;
-* eenvoudige integratie met moderne applicaties.
+* flexibiliteit
+* schaalbaarheid
+* snelle prestaties
+* eenvoudige integratie met moderne applicaties
 
-Door Docker te gebruiken werd de installatie veel eenvoudiger en reproduceerbaar.
