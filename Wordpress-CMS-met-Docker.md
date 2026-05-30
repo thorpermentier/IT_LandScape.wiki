@@ -189,13 +189,14 @@ Vul volgende gegevens in:
 * Wachtwoord
 * Emailadres
 <img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/25b969fb-11b8-45cc-91df-46755aca265c" />
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/3db15223-ec5e-4f94-b77f-023c50800539" />
 Klik daarna op:
 
 ```text
 Install WordPress
 ```
-<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/3db15223-ec5e-4f94-b77f-023c50800539" />
-<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/005463a6-91b1-4439-915d-a9e55ff0383f" />
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/005463a6-91b1-4439-915d-a9e55ff0383f" />
 
 # Mijn CV Website
 
@@ -227,7 +228,7 @@ Voorbeelden van goede CV thema’s:
 * OceanWP
 
 Ik koos voor een minimalistisch design zodat mijn CV professioneel oogt.
-<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/d14b4ac9-9b11-4a76-8cc8-cf14d716b113" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/d14b4ac9-9b11-4a76-8cc8-cf14d716b113" />
 
 
 
@@ -245,7 +246,7 @@ heb ik een pagina gemaakt met de naam:
 Mijn CV
 ```
 
-<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/35a592bc-b940-4a1e-982d-1ef33c940f18" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/35a592bc-b940-4a1e-982d-1ef33c940f18" />
 
 
 
