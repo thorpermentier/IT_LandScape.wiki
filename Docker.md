@@ -1,6 +1,5 @@
 <img width="471" height="107" alt="image" src="https://github.com/user-attachments/assets/3768086a-0b0a-4d31-a9f3-0c0a15659cd8" />
 
-# Inhoud
 
 # Inhoudstafel
 
