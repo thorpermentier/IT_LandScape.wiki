@@ -265,6 +265,8 @@ Downloadt een image van Docker Hub.
 ```bash id="11"
 docker pull nginx
 ```
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/42206a7c-33ec-4ec5-b569-18b39b22b4ca" />
+
 
 
 
@@ -276,6 +278,9 @@ Start een container op basis van een image.
 docker run nginx
 ```
 
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/538aeb32-940f-4adb-8a73-deb342537f20" />
+
+
 
 # docker ps
 
@@ -284,6 +289,7 @@ Toont actieve containers.
 ```bash id="13"
 docker ps
 ```
+<img width="900" height="100" alt="image" src="https://github.com/user-attachments/assets/ddf24125-7ff7-4608-92d0-bf37a6b23d9d" />
 
 
 
@@ -294,6 +300,7 @@ Stopt een actieve container.
 ```bash id="14"
 docker stop containernaam
 ```
+<img width="996" height="98" alt="image" src="https://github.com/user-attachments/assets/cde61f64-ad71-4320-8a00-df31a2eeaf93" />
 
 
 
@@ -304,7 +311,7 @@ Bouwt een image op basis van een Dockerfile.
 ```bash id="15"
 docker build -t mijn-image .
 ```
-
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/7a37f1ce-935c-46d6-a405-3868d2852cec" />
 
 # docker images
 
@@ -313,6 +320,7 @@ Toont alle lokale Docker images.
 ```bash id="16"
 docker images
 ```
+<img width="900" height="60" alt="image" src="https://github.com/user-attachments/assets/408c434d-ad0f-4ca8-84d5-a58b2a11c8a6" />
 
 
 # Dockerfile
