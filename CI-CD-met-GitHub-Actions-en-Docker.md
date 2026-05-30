@@ -13,13 +13,12 @@ CI/CD staat voor:
 
 CI/CD is een methode waarbij code automatisch:
 
-* getest;
-* gebouwd;
-* gedeployed wordt.
+* getest
+* gebouwd
+* gedeployed wordt
 
 Dit gebeurt via automatische pipelines.
 
----
 
 # Continuous Integration (CI)
 
@@ -27,24 +26,22 @@ Bij Continuous Integration wordt nieuwe code automatisch gecontroleerd wanneer e
 
 Voorbeelden:
 
-* automatische builds;
-* automatische tests;
-* linting;
-* dependency checks.
+* automatische builds
+* automatische tests
+* linting
+* dependency checks
 
----
 
 # Continuous Delivery / Deployment (CD)
 
 Bij Continuous Delivery of Deployment wordt de applicatie automatisch:
 
-* verpakt;
-* gepubliceerd;
-* gedeployed.
+* verpakt
+* gepubliceerd
+* gedeployed
 
 In deze opdracht publiceren we automatisch een Docker image naar GitHub Packages.
 
----
 
 # Voordelen van CI/CD
 
@@ -52,42 +49,35 @@ In deze opdracht publiceren we automatisch een Docker image naar GitHub Packages
 
 Automatische processen besparen tijd.
 
----
 
 ## Minder fouten
 
 Fouten worden sneller opgespoord.
 
----
 
 ## Automatische deployments
 
 Nieuwe versies worden automatisch gepubliceerd.
 
----
 
 ## Betere samenwerking
 
 Iedere developer werkt met dezelfde pipeline.
 
----
 
 ## Consistente builds
 
 Elke build gebeurt op exact dezelfde manier.
 
----
-
 # Projectoverzicht
 
 Voor deze opdracht heb ik:
 
-* een eenvoudige Docker applicatie gebruikt;
-* een Docker image gebouwd;
-* GitHub Actions gebruikt;
-* automatisch images gepubliceerd naar GitHub Container Registry.
+* een eenvoudige Docker applicatie gebruikt
+* een Docker image gebouwd
+* GitHub Actions gebruikt
+* automatisch images gepubliceerd naar GitHub Container Registry
 
----
 
 # Applicatie voorbereiden
 
@@ -120,7 +110,6 @@ docker-cicd-project/
         └── docker.yml
 ```
 
----
 
 # Voorbeeld server.js
 
@@ -138,7 +127,6 @@ app.listen(3000, () => {
 });
 ```
 
----
 
 # Voorbeeld package.json
 
@@ -153,7 +141,6 @@ app.listen(3000, () => {
 }
 ```
 
----
 
 # Docker image bouwen
 
@@ -175,7 +162,6 @@ EXPOSE 3000
 CMD ["node", "server.js"]
 ```
 
----
 
 # Uitleg Dockerfile
 
@@ -183,37 +169,31 @@ CMD ["node", "server.js"]
 
 Gebruikt Node.js versie 18.
 
----
 
 ## WORKDIR
 
 Maakt de werkdirectory `/app`.
 
----
 
 ## COPY
 
 Kopieert bestanden naar de container.
 
----
 
 ## RUN npm install
 
 Installeert dependencies.
 
----
 
 ## EXPOSE
 
 Opent poort 3000.
 
----
 
 ## CMD
 
 Start de Node.js server.
 
----
 
 # GitHub Actions pipeline
 
@@ -228,7 +208,6 @@ Het laat toe om:
 * Docker images te bouwen;
 * deployments automatisch uit te voeren.
 
----
 
 # Workflow bestand maken
 
@@ -244,7 +223,6 @@ Maak daarna het bestand:
 docker.yml
 ```
 
----
 
 # GitHub Actions workflow
 
@@ -292,7 +270,6 @@ jobs:
           tags: ghcr.io/${{ github.repository }}:latest
 ```
 
----
 
 # Workflow uitleg
 
@@ -307,8 +284,6 @@ on:
 
 De workflow start automatisch wanneer code gepusht wordt naar de main branch.
 
----
-
 ## actions/checkout
 
 ```yaml id="10"
@@ -317,7 +292,6 @@ uses: actions/checkout@v4
 
 Downloadt de repository tijdens de workflow.
 
----
 
 ## docker/login-action
 
@@ -327,7 +301,6 @@ uses: docker/login-action@v3
 
 Logt in op GitHub Container Registry.
 
----
 
 ## docker/build-push-action
 
@@ -337,7 +310,6 @@ uses: docker/build-push-action@v5
 
 Bouwt de Docker image en publiceert deze automatisch.
 
----
 
 # GitHub Container Registry
 
@@ -353,7 +325,6 @@ Hier worden Docker images opgeslagen.
 
 De image wordt automatisch gepubliceerd na elke push.
 
----
 
 # Image bekijken
 
@@ -365,7 +336,6 @@ GitHub Repository → Packages
 
 Daar zie je de gepubliceerde Docker image.
 
----
 
 # Workflow triggeren
 
@@ -383,25 +353,6 @@ zal GitHub Actions automatisch:
 * de Docker image rebuilden;
 * een nieuwe image publiceren.
 
----
-
-# Screenshots
-
-Voeg screenshots toe van:
-
-* GitHub repository;
-* workflow bestand;
-* succesvolle GitHub Action;
-* gepubliceerde package;
-* Docker image in GHCR.
-
-Voorbeeld:
-
-```markdown id="16"
-![GitHub Actions succesvol](images/github-actions-success.png)
-```
-
----
 
 # Problemen en oplossingen
 
@@ -413,7 +364,6 @@ Controleer:
 * Dockerfile;
 * GitHub permissions.
 
----
 
 # Probleem: image wordt niet gepubliceerd
 
@@ -425,15 +375,13 @@ packages: write
 
 in de workflow permissions.
 
----
-
 # Probleem: Docker build mislukt
 
 Controleer:
 
-* package.json;
-* Dockerfile;
-* dependencies.
+* package.json
+* Dockerfile
+* dependencies
 
 Gebruik eventueel:
 
@@ -443,7 +391,6 @@ docker build .
 
 lokaal om fouten te testen.
 
----
 
 # Handige bronnen
 
@@ -463,21 +410,20 @@ lokaal om fouten te testen.
 
 * https://docs.github.com/en/packages
 
----
 
 # Conclusie
 
 Met GitHub Actions kon ik een automatische CI/CD pipeline opzetten die:
 
-* Docker images bouwt;
-* images publiceert;
-* automatisch triggert bij wijzigingen in de repository.
+* Docker images bouwt
+* images publiceert
+* automatisch triggert bij wijzigingen in de repository
 
 CI/CD zorgt voor:
 
-* snellere development;
-* betrouwbaardere deployments;
-* consistente builds;
-* efficiëntere samenwerking.
+* snellere development
+* betrouwbaardere deployments
+* consistente builds
+* efficiëntere samenwerking
 
 Docker en GitHub Actions vormen samen een krachtige oplossing voor moderne softwareontwikkeling.
