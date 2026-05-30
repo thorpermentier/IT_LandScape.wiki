@@ -284,14 +284,7 @@ Voorbeelden:
 
 # Eindresultaat
 
-De website bevat een moderne online versie van mijn CV met:
-
-* professionele layout
-* overzichtelijke structuur
-* responsive design
-* aangepaste kleuren en lettertypes
-
-Voeg hier een screenshot toe van het eindresultaat.
+<img width="2878" height="1722" alt="image" src="https://github.com/user-attachments/assets/410645b6-6987-412b-b2c3-30946d54e8f7" />
 
 
 
@@ -355,5 +348,3 @@ WordPress bleek zeer geschikt voor het maken van een online CV dankzij:
 * professionele thema’s;
 * uitbreidbaarheid via plugins;
 * eenvoudige structuur.
-
-Door Docker te gebruiken werd het installatieproces sneller, overzichtelijker en makkelijker reproduceerbaar.
