@@ -1,7 +1,6 @@
-# CI/CD met GitHub Actions en Docker
 
+<img width="318" height="159" alt="image" src="https://github.com/user-attachments/assets/d6341402-ef24-4267-bfa0-a8507d564318" />
 
----
 
 # Inleiding tot CI/CD
 
