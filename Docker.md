@@ -85,7 +85,7 @@ Voordelen:
 
 ## Portability
 
-Containers draaien identiek op elke machine waar Docker beschikbaar is.
+Containers draaien identiek op elke machine.
 
 ## Consistency
 
@@ -95,11 +95,6 @@ Geen verschillen meer tussen development, testing en productie.
 
 Containers starten in enkele seconden.
 
-## Schaalbaarheid
-
-Applicaties kunnen eenvoudig opgeschaald worden.
-
----
 
 # Historische context
 
@@ -107,16 +102,15 @@ Docker werd uitgebracht in 2013 door Docker Inc.
 
 Het bouwde voort op Linux technologieën zoals:
 
-* namespaces;
-* cgroups.
+* namespaces
+* cgroups
 
 Docker groeide uit tot een standaard binnen:
 
-* DevOps;
-* cloud-native development;
-* microservices.
+* DevOps
+* cloud-native development
+* microservices
 
----
 
 # Huidige toepassingen
 
@@ -132,11 +126,10 @@ Elke service draait geïsoleerd in een eigen container.
 
 Docker wordt gebruikt in:
 
-* Jenkins;
-* GitHub Actions;
-* GitLab CI/CD.
+* Jenkins
+* GitHub Actions
+* GitLab CI/CD
 
----
 
 # Installatie
 
@@ -154,7 +147,6 @@ Download Docker Desktop voor jouw besturingssysteem.
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/85d02dea-a5bf-4c16-aa7e-83652a949382" />
 
----
 
 ## Stap 2
 
@@ -162,7 +154,6 @@ Dubbelklik op het gedownloade installatiebestand.
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/160a3385-767f-46bd-bf39-8125f6386b0b" />
 
----
 
 ## Stap 3
 
@@ -180,7 +171,7 @@ Toestaan
 
 <img width="600" height="580" alt="image" src="https://github.com/user-attachments/assets/6465f1a9-1fe6-460d-bdc4-c9765bfa118c" />
 
----
+
 
 ## Stap 4
 
@@ -192,7 +183,7 @@ OK
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/23580337-e2b5-40d5-b098-f71cb575e90f" />
 
----
+
 
 ## Stap 5
 
@@ -200,7 +191,7 @@ Docker Desktop wordt nu geïnstalleerd.
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/13a96af9-930d-4f74-8bd3-f1a1210ab759" />
 
----
+
 
 ## Stap 6
 
@@ -208,7 +199,7 @@ Wanneer deze melding verschijnt is Docker succesvol geïnstalleerd.
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/1844ed9c-9d23-46ae-9cec-2bca12a4edcc" />
 
----
+
 
 ## Stap 7
 
@@ -216,7 +207,7 @@ Herstart de computer.
 
 <img width="636" height="62" alt="image" src="https://github.com/user-attachments/assets/28891227-a035-4883-b36e-2ab4c5c4c61c" />
 
----
+
 
 # Installeren van WSL
 
@@ -228,7 +219,7 @@ wsl --install
 
 <img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/84bd17ae-1939-4466-956c-6ba6a094007b" />
 
----
+
 
 # Verifiëren van Docker
 
@@ -246,7 +237,7 @@ Docker version 29.4.1, build 055a478
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/8e04e0de-17db-4aa5-ba19-820e3138e0df" />
 
----
+
 
 ## WSL versie controleren
 
@@ -262,7 +253,7 @@ WSL-versie: 2.6.3.0
 
 <img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/299c2221-c7eb-40ad-8648-61ed6a07f275" />
 
----
+
 
 # Docker Commandos
 
@@ -274,7 +265,7 @@ Downloadt een image van Docker Hub.
 docker pull nginx
 ```
 
----
+
 
 # docker run
 
@@ -284,7 +275,6 @@ Start een container op basis van een image.
 docker run nginx
 ```
 
----
 
 # docker ps
 
@@ -294,7 +284,7 @@ Toont actieve containers.
 docker ps
 ```
 
----
+
 
 # docker stop
 
@@ -304,7 +294,7 @@ Stopt een actieve container.
 docker stop containernaam
 ```
 
----
+
 
 # docker build
 
@@ -314,7 +304,6 @@ Bouwt een image op basis van een Dockerfile.
 docker build -t mijn-image .
 ```
 
----
 
 # docker images
 
@@ -324,7 +313,6 @@ Toont alle lokale Docker images.
 docker images
 ```
 
----
 
 # Dockerfile
 
@@ -334,11 +322,10 @@ Een Dockerfile is een tekstbestand met instructies om automatisch een Docker ima
 
 Het beschrijft:
 
-* welke base image gebruikt wordt;
-* welke bestanden toegevoegd worden;
-* welke commando’s uitgevoerd moeten worden.
+* welke base image gebruikt wordt
+* welke bestanden toegevoegd worden
+* welke commando’s uitgevoerd moeten worden
 
----
 
 # Voorbeeld van een Dockerfile
 
@@ -358,7 +345,7 @@ EXPOSE 3000
 CMD ["npm", "start"]
 ```
 
----
+
 
 # Uitleg van elke regel
 
@@ -370,7 +357,6 @@ FROM node:18
 
 Gebruikt Node.js versie 18 als basisimage.
 
----
 
 ## WORKDIR
 
@@ -380,7 +366,6 @@ WORKDIR /app
 
 Stelt de werkmap in binnen de container.
 
----
 
 ## COPY
 
@@ -390,7 +375,6 @@ COPY package*.json ./
 
 Kopieert package bestanden naar de container.
 
----
 
 ## RUN
 
@@ -400,7 +384,6 @@ RUN npm install
 
 Installeert dependencies.
 
----
 
 ## COPY
 
@@ -410,7 +393,6 @@ COPY . .
 
 Kopieert alle projectbestanden.
 
----
 
 ## EXPOSE
 
@@ -420,7 +402,6 @@ EXPOSE 3000
 
 Opent poort 3000.
 
----
 
 ## CMD
 
@@ -430,7 +411,6 @@ CMD ["npm", "start"]
 
 Start de applicatie.
 
----
 
 # Docker Compose
 
@@ -446,14 +426,13 @@ docker-compose.yml
 
 Compose wordt gebruikt om:
 
-* databanken;
-* webservers;
-* backend services;
+* databanken
+* webservers
+* backend services
 * volledige applicaties
 
 eenvoudig samen op te starten.
 
----
 
 # Voorbeeld Docker Compose bestand
 
@@ -473,7 +452,6 @@ services:
       MYSQL_ROOT_PASSWORD: root
 ```
 
----
 
 # Wat maakt dit bestand aan?
 
@@ -486,7 +464,6 @@ web:
 
 Start een Nginx webserver.
 
----
 
 ## Poorten
 
@@ -497,7 +474,6 @@ ports:
 
 Verbindt poort 8080 van de computer met poort 80 van de container.
 
----
 
 ## Database service
 
@@ -508,7 +484,6 @@ database:
 
 Start een MySQL databank.
 
----
 
 ## Environment variables
 
@@ -519,7 +494,6 @@ environment:
 
 Stelt het root wachtwoord in.
 
----
 
 # Docker Compose commando’s
 
@@ -529,7 +503,6 @@ Stelt het root wachtwoord in.
 docker compose up -d
 ```
 
----
 
 ## Containers stoppen
 
@@ -537,7 +510,6 @@ docker compose up -d
 docker compose down
 ```
 
----
 
 ## Logs bekijken
 
@@ -545,7 +517,6 @@ docker compose down
 docker compose logs
 ```
 
----
 
 ## Containers herstarten
 
@@ -553,7 +524,6 @@ docker compose logs
 docker compose restart
 ```
 
----
 
 # Conclusie
 
@@ -561,8 +531,7 @@ Docker maakt het eenvoudiger om applicaties consistent en efficiënt te ontwikke
 
 Dankzij:
 
-* containers;
-* Dockerfiles;
-* Docker Compose;
+* containers
+* Dockerfiles
+* Docker Compose
 
-kunnen complete applicaties snel opgezet worden met minimale configuratie.
