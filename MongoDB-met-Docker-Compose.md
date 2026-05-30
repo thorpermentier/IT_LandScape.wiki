@@ -173,10 +173,8 @@ http://localhost:8081
 
 Vul het wachtwoord en login in die ingesteld staat in de .yaml document.
 ```yaml id="9t5s9d"
-    environment:
-      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
-      ME_CONFIG_MONGODB_ADMINPASSWORD: admin123
-      ME_CONFIG_MONGODB_SERVER: mongodb
+   Gebruiker: admin
+Wachtwoord: pass
 
 ```
 Nu verschijnt de Mongo Express webinterface waarmee je MongoDB kan beheren.
