@@ -1,18 +1,5 @@
 # CI/CD met GitHub Actions en Docker
 
-# Inhoud
-
-* [Inleiding tot CI/CD](#inleiding-tot-cicd)
-* [Voordelen van CI/CD](#voordelen-van-cicd)
-* [Projectoverzicht](#projectoverzicht)
-* [Applicatie voorbereiden](#applicatie-voorbereiden)
-* [Docker image bouwen](#docker-image-bouwen)
-* [GitHub Actions pipeline](#github-actions-pipeline)
-* [GitHub Container Registry](#github-container-registry)
-* [Workflow uitleg](#workflow-uitleg)
-* [Screenshots](#screenshots)
-* [Problemen en oplossingen](#problemen-en-oplossingen)
-* [Conclusie](#conclusie)
 
 ---
 
