@@ -278,6 +278,7 @@ Voorbeelden:
 
 * Elementor
 * Contact Form 7
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/fb10e9b3-7c46-4b12-9a4b-d9a453f2b20a" />
 
 
 
