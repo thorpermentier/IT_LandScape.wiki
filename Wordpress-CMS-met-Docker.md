@@ -1,4 +1,5 @@
-# Wordpress CMS met Docker
+
+<img width="266" height="190" alt="image" src="https://github.com/user-attachments/assets/897d1e4f-2152-4fa8-a07b-8e651b26181b" />
 
 ## Inleiding
 
