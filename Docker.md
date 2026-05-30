@@ -8,7 +8,6 @@
 * [Dockerfile](#dockerfile)
 * [Docker Compose](#docker-compose)
 
----
 
 # Inleiding
 
@@ -18,40 +17,37 @@ Docker is een open-source platform waarmee ontwikkelaars applicaties kunnen verp
 
 Een container bevat:
 
-* de applicatiecode;
-* libraries;
-* afhankelijkheden;
-* configuraties.
+* de applicatiecode
+* libraries
+* configuraties
 
-Hierdoor werkt een applicatie overal identiek:
+Hierdoor werkt een applicatie overal hetzelfde bijvoorbeeld:
 
-* lokaal;
-* op servers;
-* in de cloud;
-* in productieomgevingen.
+* lokaal
+* op servers
+* in de cloud
+* in productieomgevingen
 
 Docker gebruikt OS-level virtualisatie waardoor containers veel lichter zijn dan virtual machines.
 
----
 
 # Waarom gebruiken we Docker?
 
 Docker vereenvoudigt softwareontwikkeling en deployment.
 
-Het lost het bekende probleem op:
+Het lost het vaak voorkomend probleem op namelijk:
 
-```text id="1"
+
 "It works on my machine"
-```
+
 
 Belangrijke voordelen:
 
-* consistente ontwikkelomgevingen;
-* snelle deployments;
-* eenvoudig schalen van applicaties;
-* betere samenwerking tussen developers.
+* consistente werkomgeving
+* snelle deployments
+* eenvoudig schalen van applicaties
+* betere samenwerking tussen developers
 
----
 
 # Containers vs Virtual Machines
 
@@ -59,33 +55,31 @@ Belangrijke voordelen:
 
 Virtual Machines bevatten:
 
-* een volledig besturingssysteem;
-* eigen kernel;
-* veel systeemresources.
+* een volledig besturingssysteem
+* eigen Kernel
+* systeemresources
 
 Nadelen:
 
-* trager;
-* zwaarder;
-* meer geheugenverbruik.
+* trager
+* zwaarder
+* meer geheugenverbruik
 
----
 
 ## Containers
 
 Containers:
 
-* delen de kernel van het host-systeem;
-* zijn lichtgewicht;
-* starten zeer snel op.
+* delen de kernel van het host-systeem
+* zijn lichter
+* starten sneller op
 
 Voordelen:
 
-* sneller;
-* efficiënter;
-* minder resourcegebruik.
+* sneller
+* efficiënter
+* minder resourcegebruik
 
----
 
 # Voordelen van Docker
 
