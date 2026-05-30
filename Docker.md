@@ -1,4 +1,4 @@
-![alt](url)# Docker
+<img width="471" height="107" alt="image" src="https://github.com/user-attachments/assets/3768086a-0b0a-4d31-a9f3-0c0a15659cd8" />
 
 # Inhoud
 
@@ -153,6 +153,7 @@ Download Docker Desktop voor jouw besturingssysteem.
 Dubbelklik op het gedownloade installatiebestand.
 
 <img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/160a3385-767f-46bd-bf39-8125f6386b0b" />
+
 
 
 ## Stap 3
