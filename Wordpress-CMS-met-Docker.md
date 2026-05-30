@@ -7,13 +7,10 @@ Voor deze opdracht heb ik gekozen voor **WordPress** als Content Management Syst
 
 WordPress is één van de populairste CMS-systemen ter wereld en wordt gebruikt voor blogs, portfolio’s, bedrijfswebsites en webshops. Ik heb voor WordPress gekozen omdat:
 
-* het gebruiksvriendelijk is;
-* er veel documentatie beschikbaar is;
-* het eenvoudig werkt met Docker;
-* er duizenden thema’s en plugins beschikbaar zijn;
-* het gemakkelijk is om een professionele CV-website te maken.
+* het gebruiksvriendelijk is
+* er veel documentatie beschikbaar is
+* het eenvoudig werkt met Docker
 
----
 
 # Wat is WordPress?
 
@@ -21,11 +18,10 @@ WordPress is een open-source CMS geschreven in **PHP** en maakt gebruik van een 
 
 Met WordPress kan je eenvoudig:
 
-* pagina’s maken;
-* blogposts schrijven;
-* thema’s installeren;
-* plugins toevoegen;
-* websites beheren zonder veel code te schrijven.
+* pagina’s maken
+* blogposts schrijven
+* thema’s installeren
+* websites beheren zonder veel code te schrijven
 
 ## Belangrijke concepten van WordPress
 
@@ -45,10 +41,10 @@ Plugins voegen extra functionaliteiten toe aan WordPress.
 
 Voorbeelden:
 
-* contactformulieren;
-* SEO-tools;
-* portfolio modules;
-* page builders.
+* contactformulieren
+* SEO-tools
+* portfolio modules
+* page builders
 
 ### Pagina’s en berichten
 
@@ -59,7 +55,7 @@ Voorbeelden:
 
 WordPress gebruikt standaard de Gutenberg block editor waarmee je inhoud kan opbouwen via blokken.
 
----
+
 
 # Bekende websites die WordPress gebruiken
 
@@ -70,7 +66,7 @@ Enkele bekende websites die WordPress gebruiken:
 * BBC America
 * Microsoft News Blog
 
----
+
 
 # WordPress opstarten met Docker
 
@@ -82,7 +78,6 @@ Voor deze opdracht heb je nodig:
 * Docker Compose
 * Github account
 
----
 
 # Stap 1 — Maak een projectmap
 
@@ -92,8 +87,6 @@ Maak eerst een nieuwe map aan.
 mkdir wordpress-docker
 cd wordpress-docker
 ```
-
----
 
 # Stap 2 — Maak een docker-compose.yml bestand
 
@@ -143,7 +136,6 @@ volumes:
   wordpress_data:
 ```
 
----
 
 # Stap 3 — Start de containers
 
@@ -158,7 +150,6 @@ Docker zal nu:
 * een MySQL databank starten;
 * een WordPress container starten.
 
----
 
 # Stap 4 — Controleer de containers
 
@@ -173,7 +164,6 @@ Je zou twee actieve containers moeten zien:
 * wordpress_site
 * wordpress_db
 
----
 
 # Stap 5 — Open WordPress
 
@@ -185,7 +175,6 @@ http://localhost:8080
 
 Nu verschijnt het installatie-scherm van WordPress.
 
----
 
 # Stap 6 — Configureer WordPress
 
@@ -202,7 +191,6 @@ Klik daarna op:
 Install WordPress
 ```
 
----
 
 # Screenshots toevoegen
 
@@ -219,7 +207,6 @@ Voorbeeld:
 ![Docker containers](images/docker-containers.png)
 ```
 
----
 
 # Mijn CV Website
 
@@ -236,7 +223,7 @@ Mijn website bevat:
 * Contactinformatie
 * Projecten
 
----
+
 
 # Stappen voor het maken van de CV pagina
 
@@ -252,7 +239,7 @@ Voorbeelden van goede CV thema’s:
 
 Ik koos voor een minimalistisch design zodat mijn CV professioneel oogt.
 
----
+
 
 ## Stap 2 — Pagina aanmaken
 
@@ -268,7 +255,7 @@ heb ik een pagina gemaakt met de naam:
 Mijn CV
 ```
 
----
+
 
 ## Stap 3 — Inhoud toevoegen
 
@@ -280,7 +267,7 @@ Met de Gutenberg editor heb ik verschillende blokken toegevoegd:
 * kolommen;
 * iconen.
 
----
+
 
 ## Stap 4 — Extra plugins installeren
 
@@ -295,7 +282,7 @@ Voorbeelden:
 * Elementor
 * Contact Form 7
 
----
+
 
 # Eindresultaat
 
@@ -312,7 +299,6 @@ Voeg hier een screenshot toe van het eindresultaat.
 ![Eindresultaat CV Website](images/final-cv.png)
 ```
 
----
 
 # Problemen en oplossingen
 
@@ -326,7 +312,6 @@ ports:
   - "8090:80"
 ```
 
----
 
 ## Probleem: containers starten niet
 
@@ -342,7 +327,6 @@ of:
 docker logs wordpress_db
 ```
 
----
 
 # Handige bronnen
 
@@ -362,7 +346,7 @@ docker logs wordpress_db
 
 * https://docs.docker.com/compose/
 
----
+
 
 # Conclusie
 
