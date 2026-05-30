@@ -243,7 +243,7 @@ heb ik een pagina gemaakt met de naam:
 
 ```text
 Mijn CV
-![Uploading image.png…]()
+```
 
 
 
