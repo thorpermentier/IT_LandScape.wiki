@@ -1,3 +1,6 @@
+
+<img width="389" height="129" alt="image" src="https://github.com/user-attachments/assets/f95a7ab7-b6dd-4f48-b356-ecb262b11878" />
+
 # Inleiding tot MongoDB
 
 ## Wat is MongoDB?
