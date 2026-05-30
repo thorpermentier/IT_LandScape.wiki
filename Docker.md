@@ -1,44 +1,6 @@
 <img width="471" height="107" alt="image" src="https://github.com/user-attachments/assets/3768086a-0b0a-4d31-a9f3-0c0a15659cd8" />
 
 
-# Inhoudstafel
-
-* [Inleiding](#inleiding)
-  - Wat is Docker?
-  - Waarom Docker gebruiken?
-  - Containers vs Virtual Machines
-  - Voordelen van Docker
-  - Historische context
-  - Huidige toepassingen
-
-* [Installatie](#installatie)
-  - Installeren van Docker Desktop
-  - Installeren van WSL
-  - Verifiëren van Docker
-
-* [Docker Commando’s](#docker-commandos)
-  - docker pull
-  - docker run
-  - docker ps
-  - docker stop
-  - docker build
-  - docker images
-
-* [Dockerfile](#dockerfile)
-  - Wat is een Dockerfile?
-  - Voorbeeld Dockerfile
-  - Uitleg van instructies (FROM, WORKDIR, COPY, RUN, EXPOSE, CMD)
-
-* [Docker Compose](#docker-compose)
-  - Wat is Docker Compose?
-  - Voorbeeld docker-compose.yml
-  - Services uitleg (web, database)
-  - Docker Compose commando’s (up, down, logs, restart)
-
-* [Conclusie](#conclusie)
-
-
-
 # Inleiding
 
 # Wat is Docker?
