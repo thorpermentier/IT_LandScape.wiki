@@ -79,7 +79,6 @@ mkdir mongodb-docker
 cd mongodb-docker
 ```
 
----
 
 # Stap 2 — Maak een docker-compose.yml bestand
 
@@ -131,7 +130,6 @@ volumes:
   mongodb_data:
 ```
 
----
 
 # Stap 3 — Start de containers
 
@@ -144,8 +142,8 @@ docker compose up -d
 
 Docker zal nu:
 
-* een MongoDB database starten;
-* een Mongo Express beheerinterface starten.
+* een MongoDB database starten
+* een Mongo Express beheerinterface starten
 
 <img width="2144" height="554" alt="image" src="https://github.com/user-attachments/assets/5cd704ef-df3c-422c-9327-a8d229819358" />
 
