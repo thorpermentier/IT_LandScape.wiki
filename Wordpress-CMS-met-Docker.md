@@ -284,7 +284,7 @@ Voorbeelden:
 
 # Eindresultaat
 
-<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/410645b6-6987-412b-b2c3-30946d54e8f7" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/410645b6-6987-412b-b2c3-30946d54e8f7" />
 
 
 
