@@ -243,6 +243,7 @@ Naam:
 ```text id="5k2n8b"
 schoolDB
 ```
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/dbe5960f-d0a1-4ecf-b09e-adca103f247f" />
 
 
 ## Stap 2 — Maak een collectie
@@ -252,6 +253,7 @@ Naam:
 ```text id="4n7t1v"
 students
 ```
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/97060cf2-752b-41bb-a73f-4dface2958d9" />
 
 
 ## Stap 3 — Voeg een document toe
@@ -263,6 +265,7 @@ students
   "opleiding": "Toegepaste Informatica"
 }
 ```
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/d2e02bc0-61ac-4e73-8d39-943422a38ffe" />
 
 
 # Persistente opslag met Docker Volumes
