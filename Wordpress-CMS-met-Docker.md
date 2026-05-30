@@ -245,6 +245,7 @@ heb ik een pagina gemaakt met de naam:
 Mijn CV
 ```
 
+<img width="2838" height="1050" alt="image" src="https://github.com/user-attachments/assets/35a592bc-b940-4a1e-982d-1ef33c940f18" />
 
 
 
