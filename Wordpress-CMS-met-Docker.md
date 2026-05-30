@@ -144,6 +144,8 @@ Voer volgend commando uit:
 ```bash
 docker compose up -d
 ```
+<img width="1802" height="418" alt="image" src="https://github.com/user-attachments/assets/52092800-a2c8-4512-8d36-b71ed6427b62" />
+
 
 Docker zal nu:
 
@@ -158,6 +160,7 @@ Gebruik:
 ```bash
 docker ps
 ```
+<img width="1900" height="280" alt="image" src="https://github.com/user-attachments/assets/957b2f59-244a-408f-9ca4-0749e99d4a11" />
 
 Je zou twee actieve containers moeten zien:
 
@@ -172,6 +175,7 @@ Ga naar:
 ```text
 http://localhost:8080
 ```
+<img width="2874" height="1526" alt="image" src="https://github.com/user-attachments/assets/f152e933-e12f-4080-a6f1-3a7932b08cf7" />
 
 Nu verschijnt het installatie-scherm van WordPress.
 
@@ -184,29 +188,14 @@ Vul volgende gegevens in:
 * Gebruikersnaam
 * Wachtwoord
 * Emailadres
-
+<img width="1806" height="1494" alt="image" src="https://github.com/user-attachments/assets/25b969fb-11b8-45cc-91df-46755aca265c" />
 Klik daarna op:
 
 ```text
 Install WordPress
 ```
-
-
-# Screenshots toevoegen
-
-Voeg screenshots toe van:
-
-* docker compose bestand;
-* actieve containers;
-* WordPress installatiescherm;
-* werkende website.
-
-Voorbeeld:
-
-```markdown
-![Docker containers](images/docker-containers.png)
-```
-
+<img width="1704" height="684" alt="image" src="https://github.com/user-attachments/assets/3db15223-ec5e-4f94-b77f-023c50800539" />
+<img width="2866" height="1568" alt="image" src="https://github.com/user-attachments/assets/005463a6-91b1-4439-915d-a9e55ff0383f" />
 
 # Mijn CV Website
 
@@ -238,6 +227,7 @@ Voorbeelden van goede CV thema’s:
 * OceanWP
 
 Ik koos voor een minimalistisch design zodat mijn CV professioneel oogt.
+<img width="2810" height="1522" alt="image" src="https://github.com/user-attachments/assets/d14b4ac9-9b11-4a76-8cc8-cf14d716b113" />
 
 
 
@@ -253,7 +243,8 @@ heb ik een pagina gemaakt met de naam:
 
 ```text
 Mijn CV
-```
+![Uploading image.png…]()
+
 
 
 
