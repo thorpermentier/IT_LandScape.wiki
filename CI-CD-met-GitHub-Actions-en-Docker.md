@@ -180,10 +180,10 @@ GitHub Actions is een CI/CD platform geïntegreerd in GitHub.
 
 Het laat toe om:
 
-* builds uit te voeren;
-* tests te draaien;
-* Docker images te bouwen;
-* deployments automatisch uit te voeren.
+* builds uit te voeren
+* tests te draaien
+* Docker images te bouwen
+* deployments automatisch uit te voeren
 
 
 # Workflow bestand maken
