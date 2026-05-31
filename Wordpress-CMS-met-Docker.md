@@ -79,7 +79,7 @@ Voor deze opdracht heb je nodig:
 * Github account
 
 
-# Stap 1 — Maak een projectmap
+# Stap 1 - Maak een projectmap
 
 Maak eerst een nieuwe map aan.
 
@@ -88,7 +88,7 @@ mkdir wordpress-docker
 cd wordpress-docker
 ```
 
-# Stap 2 — Maak een docker-compose.yml bestand
+# Stap 2 - Maak een docker-compose.yml bestand
 
 Maak een bestand aan met de naam:
 
@@ -137,7 +137,7 @@ volumes:
 ```
 
 
-# Stap 3 — Start de containers
+# Stap 3 - Start de containers
 
 Voer volgend commando uit:
 
@@ -153,7 +153,7 @@ Docker zal nu:
 * een WordPress container starten.
 
 
-# Stap 4 — Controleer de containers
+# Stap 4 - Controleer de containers
 
 Gebruik:
 
@@ -168,7 +168,7 @@ Je zou twee actieve containers moeten zien:
 * wordpress_db
 
 
-# Stap 5 — Open WordPress
+# Stap 5 - Open WordPress
 
 Ga naar:
 
@@ -180,7 +180,7 @@ http://localhost:8080
 Nu verschijnt het installatie-scherm van WordPress.
 
 
-# Stap 6 — Configureer WordPress
+# Stap 6 - Configureer WordPress
 
 Vul volgende gegevens in:
 
@@ -221,7 +221,7 @@ Mijn website bevat:
 
 # Stappen voor het maken van de CV pagina
 
-## Stap 1 — Thema installeren
+## Stap 1 - Thema installeren
 
 Ik heb een custom WordPress thema geïnstalleerd.
 
@@ -236,7 +236,7 @@ Ik koos voor een minimalistisch design zodat mijn CV professioneel oogt.
 
 
 
-## Stap 2 — Pagina aanmaken
+## Stap 2 - Pagina aanmaken
 
 Via:
 
@@ -254,7 +254,7 @@ Mijn CV
 
 
 
-## Stap 3 — Inhoud toevoegen
+## Stap 3 - Inhoud toevoegen
 
 Met de Gutenberg editor heb ik verschillende blokken toegevoegd:
 
@@ -266,7 +266,7 @@ Met de Gutenberg editor heb ik verschillende blokken toegevoegd:
 
 
 
-## Stap 4 — Extra plugins installeren
+## Stap 4 - Extra plugins installeren
 
 Ik heb extra plugins gebruikt voor:
 
