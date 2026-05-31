@@ -88,7 +88,7 @@ Voor deze opdracht heb ik:
 Voor deze opdracht gebruikte ik de https://docs.docker.com/get-started/02_our_app/ applicatie.
 
 Bestandsstructuur:
-<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/16954c4a-a063-4adb-bd9c-864234bb4148" />
+<img width="500" height="1001" alt="image" src="https://github.com/user-attachments/assets/16954c4a-a063-4adb-bd9c-864234bb4148" />
 
 
 
