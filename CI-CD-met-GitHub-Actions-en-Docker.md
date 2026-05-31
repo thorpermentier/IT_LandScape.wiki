@@ -310,9 +310,10 @@ Ga naar:
 GitHub Repository → Packages
 ```
 
+
 Daar zie je de gepubliceerde Docker image.
 
-
+<img width="1000" height="450" alt="image" src="https://github.com/user-attachments/assets/47d573d3-ecc8-48fa-a167-91a447f8da2a" />
 # Workflow triggeren
 
 Wanneer een bestand aangepast wordt:
