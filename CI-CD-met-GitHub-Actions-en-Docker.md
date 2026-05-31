@@ -81,7 +81,7 @@ Voor deze opdracht heb ik:
 
 # Applicatie voorbereiden
 
-## Stap 1 — Nieuwe repository maken
+## Stap 1 - Nieuwe repository maken
 
 Maak een nieuwe GitHub repository aan.
 
@@ -91,9 +91,8 @@ Voorbeeld:
 docker-cicd-project
 ```
 
----
 
-# Stap 2 — Applicatie toevoegen
+# Stap 2 - Applicatie toevoegen
 
 Voor deze opdracht gebruikte ik een eenvoudige Node.js applicatie.
 
