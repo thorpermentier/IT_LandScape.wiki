@@ -262,9 +262,8 @@ De workflow start automatisch wanneer code gepusht wordt naar de main branch.
 
 ## actions/checkout
 
-```yaml id="10"
-uses: actions/checkout@v4
-```
+<img width="2110" height="810" alt="image" src="https://github.com/user-attachments/assets/9e24430a-c51c-4c81-98b4-3083e0acd1be" />
+
 
 Downloadt de repository tijdens de workflow.
 
