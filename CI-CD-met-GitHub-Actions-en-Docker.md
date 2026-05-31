@@ -88,7 +88,7 @@ Voor deze opdracht heb ik:
 Voor deze opdracht gebruikte ik de https://docs.docker.com/get-started/02_our_app/ applicatie.
 
 Bestandsstructuur:
-<img width="612" height="1474" alt="image" src="https://github.com/user-attachments/assets/16954c4a-a063-4adb-bd9c-864234bb4148" />
+<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/16954c4a-a063-4adb-bd9c-864234bb4148" />
 
 
 
@@ -111,7 +111,7 @@ app.listen(3000, () => {
 
 # Voorbeeld package.json
 
-<img width="1616" height="1122" alt="image" src="https://github.com/user-attachments/assets/6bb6074f-140d-4968-afc5-8fd7928d554d" />
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/6bb6074f-140d-4968-afc5-8fd7928d554d" />
 
 
 
@@ -262,7 +262,7 @@ De workflow start automatisch wanneer code gepusht wordt naar de main branch.
 
 ## actions/checkout
 
-<img width="2110" height="810" alt="image" src="https://github.com/user-attachments/assets/9e24430a-c51c-4c81-98b4-3083e0acd1be" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/9e24430a-c51c-4c81-98b4-3083e0acd1be" />
 
 
 Downloadt de repository tijdens de workflow.
