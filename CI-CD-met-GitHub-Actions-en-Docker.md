@@ -28,7 +28,6 @@ Voorbeelden:
 
 * automatische builds
 * automatische tests
-* linting
 * dependency checks
 
 
@@ -73,41 +72,24 @@ Elke build gebeurt op exact dezelfde manier.
 
 Voor deze opdracht heb ik:
 
-* een eenvoudige Docker applicatie gebruikt
-* een Docker image gebouwd
-* GitHub Actions gebruikt
-* automatisch images gepubliceerd naar GitHub Container Registry
-
+* een bestaande Node.js voorbeeldapplicatie gebruikt
+* een Docker image gemaakt
+* fouten opgelost tijdens Docker build (o.a. start script + uuid error)
+* GitHub Actions pipeline opgezet
+* automatisch Docker images gepubliceerd naar GitHub Container Registry
 
 # Applicatie voorbereiden
 
-## Stap 1 - Nieuwe repository maken
-
-Maak een nieuwe GitHub repository aan.
-
-Voorbeeld:
-
-```text id="1"
-docker-cicd-project
-```
 
 
-# Stap 2 - Applicatie toevoegen
 
-Voor deze opdracht gebruikte ik een eenvoudige Node.js applicatie.
+# Applicatie toevoegen
+
+Voor deze opdracht gebruikte ik de https://docs.docker.com/get-started/02_our_app/ applicatie.
 
 Bestandsstructuur:
+<img width="612" height="1474" alt="image" src="https://github.com/user-attachments/assets/16954c4a-a063-4adb-bd9c-864234bb4148" />
 
-```text id="2"
-docker-cicd-project/
-│
-├── Dockerfile
-├── package.json
-├── server.js
-└── .github/
-    └── workflows/
-        └── docker.yml
-```
 
 
 # Voorbeeld server.js
@@ -129,19 +111,12 @@ app.listen(3000, () => {
 
 # Voorbeeld package.json
 
-```json id="4"
-{
-  "name": "docker-cicd-project",
-  "version": "1.0.0",
-  "main": "server.js",
-  "dependencies": {
-    "express": "^4.18.2"
-  }
-}
-```
+<img width="1616" height="1122" alt="image" src="https://github.com/user-attachments/assets/6bb6074f-140d-4968-afc5-8fd7928d554d" />
+
 
 
 # Docker image bouwen
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/8659ffdc-dd5e-4de4-83fb-2998552414dc" />
 
 # Dockerfile
 
@@ -160,6 +135,7 @@ EXPOSE 3000
 
 CMD ["node", "server.js"]
 ```
+<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/459f7b4d-7a60-42d9-9f92-a984c42641f4" />
 
 
 # Uitleg Dockerfile
@@ -268,6 +244,7 @@ jobs:
           push: true
           tags: ghcr.io/${{ github.repository }}:latest
 ```
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/90633161-d809-4c54-be88-469040d6f23a" />
 
 
 # Workflow uitleg
@@ -348,9 +325,9 @@ git push
 
 zal GitHub Actions automatisch:
 
-* de workflow starten;
-* de Docker image rebuilden;
-* een nieuwe image publiceren.
+* de workflow starten
+* de Docker image rebuilden
+* een nieuwe image publiceren
 
 
 # Problemen en oplossingen
