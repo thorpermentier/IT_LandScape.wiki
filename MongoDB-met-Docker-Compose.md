@@ -73,7 +73,7 @@ Voor deze opdracht heb je nodig:
 * GitHub account
 
 
-# Stap 1 — Maak een projectmap
+# Stap 1 - Maak een projectmap
 
 Maak eerst een nieuwe map aan:
 
@@ -83,7 +83,7 @@ cd mongodb-docker
 ```
 
 
-# Stap 2 — Maak een docker-compose.yml bestand
+# Stap 2 - Maak een docker-compose.yml bestand
 
 Maak een bestand aan met de naam:
 
@@ -134,7 +134,7 @@ volumes:
 ```
 
 
-# Stap 3 — Start de containers
+# Stap 3 - Start de containers
 
 Voer volgend commando uit:
 
@@ -151,7 +151,7 @@ Docker zal nu:
 <img width="1000" height="275" alt="image" src="https://github.com/user-attachments/assets/5cd704ef-df3c-422c-9327-a8d229819358" />
 
 
-# Stap 4 — Controleer de actieve containers
+# Stap 4 - Controleer de actieve containers
 
 Gebruik:
 
@@ -166,7 +166,7 @@ Je zou volgende containers moeten zien:
 <img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/431c9f23-3d8b-49d1-a833-e9aa5f7bb8c1" />
 
 
-# Stap 5 — Open Mongo Express
+# Stap 5 - Open Mongo Express
 
 Ga naar:
 
@@ -239,7 +239,7 @@ Hiermee kan je:
 
 # Voorbeeld van een database aanmaken
 
-## Stap 1 — Maak een database
+## Stap 1 - Maak een database
 
 Naam:
 
@@ -249,7 +249,7 @@ schoolDB
 <img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/dbe5960f-d0a1-4ecf-b09e-adca103f247f" />
 
 
-## Stap 2 — Maak een collectie
+## Stap 2 - Maak een collectie
 
 Naam:
 
@@ -259,7 +259,7 @@ students
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/97060cf2-752b-41bb-a73f-4dface2958d9" />
 
 
-## Stap 3 — Voeg een document toe
+## Stap 3 - Voeg een document toe
 
 ```json id="9p4r6x"
 {
@@ -315,9 +315,9 @@ docker exec mongodb_container mongorestore /backup
 
 MongoDB ondersteunt horizontale schaalbaarheid via:
 
-* replication;
-* sharding;
-* clustering.
+* replication
+* sharding
+* clustering
 
 Dit maakt MongoDB geschikt voor grote applicaties en cloudomgevingen.
 
